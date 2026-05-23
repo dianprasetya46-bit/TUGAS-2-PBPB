@@ -1,0 +1,7 @@
+{
+  "name": "tugas2pbpb",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
